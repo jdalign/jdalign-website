@@ -1,0 +1,10 @@
+# JD Align
+
+> JD Align is Jakub Dziurdz's independent technology consultancy. It helps business leaders make technology decisions and leads product, delivery and business change.
+
+## Start here
+
+- [Consulting expertise](https://jdalign.com/#services)
+- [AI adoption](https://jdalign.com/#ai)
+- [About Jakub Dziurdz](https://jdalign.com/#about)
+- [Contact JD Align](https://jdalign.com/#contact)
