@@ -38,7 +38,8 @@
           "@id": "https://jdalign.com/#organization",
           "url": "https://jdalign.com/",
           "name": "JD Align",
-          "logo": "https://jdalign.com/assets/jd-align-logo.png"
+          "logo": "https://jdalign.com/assets/jd-align-logo.png",
+          "sameAs": "https://www.linkedin.com/company/jd-align/"
         },
         {
           "@type": "Person",
@@ -192,7 +193,7 @@
       text-decoration: none;
     }
     .button:hover { background: #edf2ff; }
-    .hero .contact-link { min-height: 44px; display: inline-flex; align-items: center; }
+    .actions .contact-link { min-height: 44px; display: inline-flex; align-items: center; }
     .text-link, .contact-link { font-weight: 650; text-underline-offset: 4px; }
 
     .section { padding-block: clamp(35px, 4.65cqw, 65px); }
@@ -251,7 +252,7 @@
     #about { background: #f5f7fb; }
     #contact { background: var(--blue); color: white; }
     #contact p { color: #eef2ff; }
-    #contact .button { margin-top: 20px; }
+    #contact .button { text-align: center; }
     .footer { display: flex; justify-content: space-between; gap: 14px; padding-block: 16px; color: var(--muted); font-size: 14px; }
     .footer a { text-underline-offset: 4px; }
 
@@ -432,7 +433,10 @@
         <div class="wrap">
           <h2 id="contact-title">Talk to Jakub</h2>
           <p class="section-intro">If a technology decision affects several teams, or you're looking for someone to own what happens after it, tell Jakub what you're weighing up.</p>
-          <a class="button" href="https://www.linkedin.com/in/jakubdziurdz/">View Jakub's LinkedIn profile</a>
+          <div class="actions">
+            <a class="button" href="https://www.linkedin.com/in/jakubdziurdz/">Connect with Jakub on LinkedIn</a>
+            <a class="contact-link" href="https://www.linkedin.com/company/jd-align/">Follow JD Align on LinkedIn</a>
+          </div>
         </div>
       </section>
     </main>
